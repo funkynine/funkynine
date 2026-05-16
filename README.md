@@ -28,7 +28,7 @@
 
 I architect and build complex frontend systems — the kind that have to work reliably under real-world pressure: live GPS streams, concurrent WebSocket rooms, 20k-row data grids, browser-native video processing.
 
-At **Five Systems Development** I'm the sole technical owner of **7+ concurrent client projects**, setting architecture, enforcing quality, and owning delivery across Fintech, Logistics, and Media verticals.
+Sole technical owner of **7+ concurrent client projects** — setting architecture, enforcing quality, and owning delivery across Fintech, Logistics, and Media verticals.
 
 <br/>
 
