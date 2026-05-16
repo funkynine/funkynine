@@ -1,22 +1,26 @@
-<h1 align="center">Ihor Bazyliuk</h1>
-<h3 align="center">Senior Frontend Engineer · Tech Lead · Full-Stack</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2339,100:162447&height=220&section=header&text=Ihor%20Bazyliuk&fontSize=54&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=Senior%20Frontend%20Engineer%20%C2%B7%20Tech%20Lead%20%C2%B7%20Full-Stack&descAlignY=58&descSize=18&descColor=64b5f6" width="100%" />
 
-<p align="center">
-  <em>7+ years shipping production systems across Fintech, Logistics, Media & Enterprise</em><br/>
-  <em>Angular · React · TypeScript · Real-time systems · AI tooling</em>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ihor-bazyliuk" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://t.me/funkynine" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="mailto:ihorbazyliuk@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/ihor-bazyliuk">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://t.me/funkynine">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+<a href="mailto:ihorbazyliuk@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=funkynine&style=for-the-badge&color=162447&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=2500&color=64B5F6&center=true&vCenter=true&width=620&height=36&lines=Transit+platform+live+across+15+cities+%C2%B7+3+countries;FFmpeg+%2B+WebAssembly+%E2%80%94+video+editor+with+zero+server+uploads;Emergency+SignalR+rescue+%E2%80%94+sub-millisecond+UI+sync;7%2B+concurrent+production+projects+%C2%B7+sole+tech+owner" />
+
+</div>
+
+<br/>
 
 ---
 
@@ -24,57 +28,97 @@
 
 I architect and build complex frontend systems — the kind that have to work reliably under real-world pressure: live GPS streams, concurrent WebSocket rooms, 20k-row data grids, browser-native video processing.
 
-At **Five Systems Development** I've been the sole technical owner of 7+ concurrent client projects — setting architecture, enforcing quality, and owning delivery timelines end-to-end across Fintech, Logistics, and Media verticals.
+At **Five Systems Development** I'm the sole technical owner of **7+ concurrent client projects**, setting architecture, enforcing quality, and owning delivery across Fintech, Logistics, and Media verticals.
 
-A few things I'm proud of:
-- Shipped a **real-time transit platform** running live across **15 cities in 3 countries**
-- **Rescued a poker platform** as emergency consultant — resolved SignalR race conditions, achieved sub-millisecond UI state sync
-- Built a **browser-native video editor** using FFmpeg compiled to WebAssembly — zero server uploads
-- Led a **junior mentorship program** that brought trainees to independent production contribution in 3 months
-- BSc in Cybersecurity — I bring security-aware thinking to every auth flow and client-side trust boundary
+<br/>
+
+| | |
+|:---:|:---|
+| 🚀 | Shipped a real-time transit platform across **15 cities in 3 countries** as sole frontend architect |
+| ♠️ | Called in to rescue a stalled poker platform — eliminated SignalR race conditions, achieved **sub-ms UI sync** |
+| 🎬 | Built a **browser-native video editor** — FFmpeg compiled to WebAssembly, zero server uploads |
+| 🛡️ | BSc Cybersecurity — security-aware thinking in every auth flow and client-side trust boundary |
+| 👨‍🏫 | Mentorship program that brought trainees to independent production contribution in **3 months** |
+
+<br/>
 
 ---
 
 ## Case Studies
 
-> All production work is under NDA. These repos document architecture, decisions, and challenges — without proprietary code.
+> Production code is under NDA. These repos document architecture, engineering decisions, and hard problems — no proprietary code.
+
+<br/>
 
 <table>
   <tr>
-    <td width="50%">
+    <td valign="top" width="50%">
       <h3>🚌 Real-time Transit Platform</h3>
-      <p>Sole frontend architect on a transit & ticketing system live in <strong>15 cities across 3 countries</strong>. NgRx state machine managing 5+ concurrent live data streams: GPS, schedules, ticketing, operator sync.</p>
-      <p><code>Angular</code> <code>NgRx</code> <code>RxJS</code> <code>Ionic</code> <code>NX</code> <code>Tailwind</code></p>
-      <a href="https://github.com/funkynine/case-study-transit-platform">→ Read case study</a>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+      <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=reactivex&logoColor=white" />
+      <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
+      <img src="https://img.shields.io/badge/NX-143055?style=flat-square&logo=nx&logoColor=white" />
+      <br/><br/>
+      <p>Sole frontend architect. Live in <strong>15 cities · 3 countries</strong>. NgRx state machine managing 5+ concurrent live streams: GPS, schedules, ticketing, operator sync. Single NX monorepo ships web + iOS + Android simultaneously.</p>
+      <a href="https://github.com/funkynine/case-study-transit-platform"><b>→ Read case study</b></a>
     </td>
-    <td width="50%">
+    <td valign="top" width="50%">
       <h3>🎬 Browser-Native Video Editor</h3>
-      <p>Professional-grade video processing entirely in the browser — FFmpeg compiled to WebAssembly. No server uploads, no backend processing. Complex timeline UI with frame-accurate scrubbing.</p>
-      <p><code>Vue</code> <code>Vuex</code> <code>FFmpeg/WASM</code> <code>WebAssembly</code> <code>Webpack</code></p>
-      <a href="https://github.com/funkynine/case-study-video-editor-wasm">→ Read case study</a>
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vuex-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" />
+      <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" />
+      <br/><br/>
+      <p>Professional-grade video processing <strong>entirely in the browser</strong>. FFmpeg compiled to WASM via Emscripten. Frame-accurate timeline. Export to MP4 via Blob URL — <strong>zero server involvement</strong>, zero uploads.</p>
+      <a href="https://github.com/funkynine/case-study-video-editor-wasm"><b>→ Read case study</b></a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td valign="top" width="50%">
       <h3>♠️ Poker Platform — Emergency Rescue</h3>
-      <p>Called in as emergency consultant when the platform was stalled. Re-architected the WebSocket/SignalR event model to eliminate race conditions across concurrent game rooms — achieved <strong>sub-millisecond UI state responsiveness</strong>.</p>
-      <p><code>React</code> <code>Redux</code> <code>WebSockets</code> <code>SignalR</code></p>
-      <a href="https://github.com/funkynine/case-study-poker-signalr-rescue">→ Read case study</a>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" />
+      <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+      <br/><br/>
+      <p>Called in when releases had stopped. Diagnosed race conditions across concurrent game rooms. Re-architected the WebSocket/SignalR event model with sequence numbers + ordered buffers — achieved <strong>sub-millisecond UI state sync</strong>.</p>
+      <a href="https://github.com/funkynine/case-study-poker-signalr-rescue"><b>→ Read case study</b></a>
     </td>
-    <td width="50%">
+    <td valign="top" width="50%">
       <h3>🧩 All-in-One Collaboration Suite</h3>
-      <p>Architected a platform with the feature surface of Jira + MS Teams + Slack — in a single Angular app. Kanban, real-time chat, workspace management, native mobile via Ionic.</p>
-      <p><code>Angular</code> <code>NgRx</code> <code>WebSockets</code> <code>Ionic</code> <code>Sass</code></p>
-      <a href="https://github.com/funkynine/case-study-collaboration-suite">→ Read case study</a>
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+      <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=reactivex&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
+      <br/><br/>
+      <p>Feature surface of Jira + MS Teams + Slack — in a single Angular app. Kanban, real-time chat, workspace management, native mobile. Component library later adopted across <strong>8+ internal products</strong>.</p>
+      <a href="https://github.com/funkynine/case-study-collaboration-suite"><b>→ Read case study</b></a>
     </td>
   </tr>
 </table>
 
+<br/>
+
 ---
 
-## Tech Stack
+## Stack
 
-**Frontend**
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,angular,react,vue,nodejs,nestjs,postgres,mongodb&theme=dark&perline=8" />
+<br/>
+<img src="https://skillicons.dev/icons?i=redux,tailwind,sass,webpack,ionic,electron,figma,git&theme=dark&perline=8" />
+
+</div>
+
+<br/>
+
+<details>
+<summary><b>Full breakdown by category</b></summary>
+<br/>
+
+**Core Frontend**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
@@ -91,12 +135,14 @@ A few things I'm proud of:
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![SSE](https://img.shields.io/badge/SSE-0d1117?style=flat-square&logo=apache&logoColor=white)
 
 **Architecture & Tooling**
 
 ![NX](https://img.shields.io/badge/NX-143055?style=flat-square&logo=nx&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 
 **Backend**
@@ -111,17 +157,36 @@ A few things I'm proud of:
 ![Claude](https://img.shields.io/badge/Claude_API-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 
+</details>
+
+<br/>
+
 ---
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=funkynine&show_icons=true&theme=dark&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=funkynine&layout=compact&theme=dark&hide_border=true" height="160" />
-</p>
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=funkynine&theme=darkhub&no-frame=true&row=1&column=6&margin-w=8" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=funkynine&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=64b5f6&icon_color=64b5f6&text_color=c9d1d9" height="165" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=funkynine&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64b5f6&text_color=c9d1d9" height="165" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=funkynine&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=1e3a5f&ring=64b5f6&fire=fbbf24&currStreakLabel=64b5f6&sideLabels=64b5f6&dates=8b949e" />
+
+</div>
+
+<br/>
 
 ---
 
-<p align="center">
-  <sub>Open to Senior / Lead Frontend roles · Remote · Product companies · $3k–5k+</sub>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:162447,50:0f2339,100:0d1117&height=100&section=footer" width="100%" />
+
+<div align="center">
+  <sub>Open to <b>Senior / Lead Frontend</b> roles &nbsp;·&nbsp; Remote &nbsp;·&nbsp; Product companies &nbsp;·&nbsp; $3k–5k+</sub>
+</div>
