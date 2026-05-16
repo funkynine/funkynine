@@ -163,29 +163,5 @@ Sole technical owner of **7+ concurrent client projects** — setting architectu
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=funkynine&theme=darkhub&no-frame=true&row=1&column=6&margin-w=8" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=funkynine&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=64b5f6&icon_color=64b5f6&text_color=c9d1d9" height="165" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=funkynine&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=64b5f6&text_color=c9d1d9" height="165" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=funkynine&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=1e3a5f&ring=64b5f6&fire=fbbf24&currStreakLabel=64b5f6&sideLabels=64b5f6&dates=8b949e" />
-
-</div>
-
-<br/>
-
----
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:162447,50:0f2339,100:0d1117&height=100&section=footer" width="100%" />
 
-<div align="center">
-</div>
