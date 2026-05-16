@@ -188,5 +188,4 @@ Sole technical owner of **7+ concurrent client projects** — setting architectu
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:162447,50:0f2339,100:0d1117&height=100&section=footer" width="100%" />
 
 <div align="center">
-  <sub>Open to <b>Senior / Lead Frontend</b> roles &nbsp;·&nbsp; Remote &nbsp;·&nbsp; Product companies &nbsp;·&nbsp; $3k–5k+</sub>
 </div>
